@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoCode: Первый день | Визуальная новелла</title>
+    <link rel="stylesheet" href="css/menu.css">
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="title-screen" id="title-screen">
+        <div class="title-content">
+            <h1 class="game-title">NEOCODE</h1>
+            <h2 class="game-subtitle">Первый день в IT</h2>
+            <p class="game-tagline">Визуальная новелла-онбординг</p>
+            
+            <div class="title-decoration">
+                <div class="pixel-grid"></div>
+                <div class="glow-effect"></div>
+            </div>
+            
+            <button class="start-button" id="start-button">
+                <span class="button-text">НАЧАТЬ ПЕРВЫЙ ДЕНЬ</span>
+                <span class="button-hint">⏎ Enter</span>
+            </button>
+            
+            <div class="title-footer">
+                <p>Интерактивный тренажер для новичков в IT</p>
+                <p class="copyright">🎨 Все персонажи и графика нарисованы вручную</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="main-menu hidden" id="main-menu">
+        <div class="container">
+            <!-- Тот же контент что и раньше, но с историей -->
+            <header class="story-header">
+                <div class="story-progress">
+                    <span class="progress-label">День 1 из 1</span>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 0%"></div>
+                    </div>
+                </div>
+                <h1 class="story-title">Мой первый день в NeoCode</h1>
+            </header>
+
+            <main class="story-blocks">
+                <!-- Блоки теперь как "главы" истории -->
+                <div class="story-chapter" id="chapter-1">
+                    <div class="chapter-meta">
+                        <span class="chapter-number">Глава 1</span>
+                        <span class="chapter-time">🌅 8:00 утра</span>
+                    </div>
+                    <a href="novel.html?chapter=intro" class="chapter-card">
+                        <div class="chapter-icon">🚪</div>
+                        <div class="chapter-content">
+                            <h2>Встреча в офисе</h2>
+                            <p>Знакомство с Nova, вашим цифровым проводником</p>
+                            <div class="chapter-status">
+                                <span class="status-new">Новая глава</span>
+                                <span class="chapter-length">~5 минут</span>
+                            </div>
+                        </div>
+                        <div class="chapter-play">▶️</div>
+                    </a>
+                </div>
+
+                <div class="story-chapter disabled" id="chapter-2">
+                    <div class="chapter-meta">
+                        <span class="chapter-number">Глава 2</span>
+                        <span class="chapter-time">🏢 9:00 утра</span>
+                    </div>
+                    <div class="chapter-card">
+                        <div class="chapter-icon">🗺️</div>
+                        <div class="chapter-content">
+                            <h2>Карта связей</h2>
+                            <p>Кто решает проблемы в компании? Узнай команду</p>
+                            <div class="chapter-status">
+                                <span class="status-locked">🔒 Доступно после Главы 1</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Остальные главы (3, 4, 5) в таком же формате -->
+            </main>
+
+            <footer class="story-footer">
+                <div class="character-preview">
+                    <div class="character-avatar">
+                        <div class="avatar-placeholder">👩‍💼</div>
+                    </div>
+                    <div class="character-info">
+                        <h3>Ваш проводник</h3>
+                        <p><strong>Nova</strong> — AI-ассистент онбординга</p>
+                        <p class="character-quote">"Привет! Я помогу тебе освоиться в первый день"</p>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="js/menu.js"></script>
+</body>
+</html>
